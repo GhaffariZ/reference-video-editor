@@ -1,0 +1,11 @@
+# Core visual contact-sheet, exposure & optical-flow inspection (scripts/inspect_rushes.py)
+av>=14.0.0
+numpy>=1.26.0
+opencv-python-headless>=4.10.0
+pillow>=11.0.0
+
+# Optional audio transcription, RMS pocket detection & Suno mixing
+faster-whisper>=1.1.0
+soundfile>=0.12.1
+scipy>=1.14.0
+librosa>=0.10.2

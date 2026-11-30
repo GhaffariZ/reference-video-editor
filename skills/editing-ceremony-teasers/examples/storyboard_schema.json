@@ -1,0 +1,48 @@
+{
+  "project_name": "Ceremony_Teaser_Example",
+  "fps": 25,
+  "width": 1920,
+  "height": 1080,
+  "total_duration_sec": 111.0,
+  "user_aep_lumetri_overrides": {
+    "example_dome_clip.mp4": {
+      "exp": 2.0,
+      "sat": 130.0
+    }
+  },
+  "transition_budget_target": {
+    "clean_cuts_ratio": 0.5,
+    "soft_dissolves_ratio": 0.15,
+    "gentle_glides_and_dolly_ratio": 0.3,
+    "special_accent_ratio": 0.05
+  },
+  "acts": [
+    {
+      "act_id": "act1_hook",
+      "window_sec": [0.0, 17.4],
+      "sample_transitions": ["opening_horizontal_open", "gentle_glide_down", "cut", "arch_portal", "soft_dissolve", "warm_veil_morph", "smooth_dolly_in"]
+    },
+    {
+      "act_id": "act2_narrative",
+      "window_sec": [17.4, 44.35],
+      "sample_transitions": ["match_cut_dissolve", "cut", "gentle_glide_right", "soft_dissolve", "warm_veil_morph"]
+    },
+    {
+      "act_id": "act3_vintage_rawda",
+      "window_sec": [44.35, 74.45],
+      "note": "First half 4:3 vintage monochrome paired with Speaker B board vocal; second half full crimson scope breakout",
+      "sample_transitions": ["soft_dissolve", "cut", "smooth_dolly_out", "gentle_glide_right", "warm_veil_morph"]
+    },
+    {
+      "act_id": "act4_shoor_climax",
+      "window_sec": [74.45, 103.9],
+      "note": "Secondary Suno motif drop + multi-speaker showcase + beat cuts",
+      "sample_transitions": ["warm_veil_morph", "cut", "smooth_dolly_in", "rgb_glitch", "gentle_glide_left"]
+    },
+    {
+      "act_id": "outro_title",
+      "window_sec": [103.9, 111.0],
+      "sample_transitions": ["warm_veil_morph"]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "editing-ceremony-teasers",
+  "description": "Use when planning, editing, color-matching, scoring, or rendering multi-camera ceremony, Hey'at, or #ماجرا cinematic event teasers with After Effects, Premiere XML, Suno tracks, board mixer WAVs (ZOOM), or local/AI SFX packs.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Ghaffari",
+    "email": "ma84ghaffari@gmail.com",
+    "url": "https://github.com/GhaffariZ"
+  },
+  "homepage": "https://github.com/GhaffariZ/editing-ceremony-teasers",
+  "repository": "https://github.com/GhaffariZ/editing-ceremony-teasers",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "video-editing",
+    "after-effects",
+    "premiere-pro",
+    "ceremony-teaser",
+    "suno",
+    "whisper",
+    "majara"
+  ]
+}
