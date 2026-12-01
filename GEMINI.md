@@ -1,3 +1,3 @@
-# Editing Ceremony Teasers
+# Reference Video Editor
 
-Activate the `editing-ceremony-teasers` skill at [skills/editing-ceremony-teasers/SKILL.md](skills/editing-ceremony-teasers/SKILL.md) for any multi-camera ceremony or event teaser task.
+Activate the `reference-video-editor` skill at [skills/reference-video-editor/SKILL.md](skills/reference-video-editor/SKILL.md) for any reference-driven, interview, vertical Reels, ceremony, or event video editing task.

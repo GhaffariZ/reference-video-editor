@@ -1,5 +1,5 @@
 {
-  "name": "editing-ceremony-teasers",
-  "description": "Multi-camera ceremony, Hey'at, and #ماجرا cinematic teaser skill for After Effects, Premiere XML, Suno tracks, and board audio",
-  "version": "1.0.0"
+  "name": "reference-video-editor",
+  "description": "Cross-agent reference-driven video editing skill for After Effects, Premiere XML, and FFmpeg mastering (vertical Reels, interviews, events, and #ماجرا teasers)",
+  "version": "2.0.0"
 }

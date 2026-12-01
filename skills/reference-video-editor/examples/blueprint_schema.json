@@ -1,0 +1,49 @@
+{
+  "project_name": "Universal_Reference_Project",
+  "mode": "reference_video | text_brief",
+  "preset_optional": "vertical-interview-reels | ceremony-teaser-majara | custom",
+  "delivery_mode": "ae_and_xml_only | full_render_mp4",
+  "format": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 25,
+    "has_letterbox": false,
+    "letterbox_aspect": null,
+    "total_duration_sec": 120.0
+  },
+  "resources": {
+    "rushes_dir": "C:/path/to/rushes",
+    "allowed_speaker_files": ["C0262.MP4"],
+    "excluded_speaker_files": ["C0263.MP4", "C0287.MP4"],
+    "audio_single_channel_fix": "left_to_centered_dual_mono",
+    "music_tracks": ["path/to/act1_track.flac", "path/to/act2_bed.mp3"],
+    "sfx_dir": "path/to/sfx",
+    "title_overlay_png": "path/to/logo.png",
+    "preserve_existing_aep": null
+  },
+  "acts": [
+    {
+      "act_id": "act1_staccato_hook",
+      "window_sec": [0.0, 17.6],
+      "blackouts_sec": [[0.0, 1.32], [2.96, 4.56], [5.88, 7.20], [16.32, 17.60]],
+      "broll_uniqueness": "strict_1x",
+      "transitions": ["cut"]
+    },
+    {
+      "act_id": "act2_interview_and_broll",
+      "window_sec": [17.6, 115.26],
+      "speech_slices": [
+        {"source": "C0262.MP4", "src_in": 48.62, "src_out": 73.22, "tl_in": 17.60, "tl_out": 42.20}
+      ],
+      "broll_speed": 0.50,
+      "broll_uniqueness": "strict_1x",
+      "transitions": ["cut", "soft_dissolve"]
+    },
+    {
+      "act_id": "act3_outro",
+      "window_sec": [115.26, 120.0],
+      "backdrop_dark_solid": true,
+      "title_scale_pct": 165.0
+    }
+  ]
+}

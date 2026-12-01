@@ -1,22 +1,22 @@
 {
-  "name": "editing-ceremony-teasers",
-  "displayName": "Editing Ceremony Teasers",
-  "description": "Multi-camera ceremony, Hey'at, and #ماجرا cinematic teaser workflow for After Effects, Premiere XML, Suno tracks, and board WAVs.",
-  "version": "1.0.0",
+  "name": "reference-video-editor",
+  "displayName": "Reference Video Editor",
+  "description": "Reference-driven universal video editing workflow for After Effects, Premiere XML, and FFmpeg mastering across 9:16 Reels, interviews, events, and #ماجرا teasers.",
+  "version": "2.0.0",
   "author": {
     "name": "Ghaffari",
     "email": "ma84ghaffari@gmail.com"
   },
-  "homepage": "https://github.com/GhaffariZ/editing-ceremony-teasers",
-  "repository": "https://github.com/GhaffariZ/editing-ceremony-teasers",
+  "homepage": "https://github.com/GhaffariZ/reference-video-editor",
+  "repository": "https://github.com/GhaffariZ/reference-video-editor",
   "license": "MIT",
   "keywords": [
     "skills",
+    "video-editing",
     "after-effects",
     "premiere-pro",
-    "video-editing",
-    "suno",
-    "majara"
+    "reels",
+    "color-grading"
   ],
   "skills": "./skills/"
 }

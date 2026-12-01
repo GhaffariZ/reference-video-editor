@@ -1,22 +1,23 @@
 {
-  "name": "editing-ceremony-teasers",
-  "version": "1.0.0",
-  "description": "Multi-camera ceremony, Hey'at, and #ماجرا cinematic event teaser skill: non-destructive AE layer auditing, seek-sampled rush analysis, Whisper+RMS vocal trimming, Suno bed syncing, and silky Bezier transitions.",
+  "name": "reference-video-editor",
+  "version": "2.0.0",
+  "description": "Reference-driven cross-agent video editing skill: automated reference breakdown, resource gate, --xruler cross-aspect rush inspection, single-channel mono clarification, zero-duplicate B-roll curation, non-destructive AE patching, and spot-check verification.",
   "author": {
     "name": "Ghaffari",
     "email": "ma84ghaffari@gmail.com",
     "url": "https://github.com/GhaffariZ"
   },
-  "homepage": "https://github.com/GhaffariZ/editing-ceremony-teasers",
-  "repository": "https://github.com/GhaffariZ/editing-ceremony-teasers",
+  "homepage": "https://github.com/GhaffariZ/reference-video-editor",
+  "repository": "https://github.com/GhaffariZ/reference-video-editor",
   "license": "MIT",
   "keywords": [
     "video-editing",
+    "reference-video",
     "after-effects",
     "premiere-pro",
-    "suno",
+    "reels",
     "ceremony",
-    "majara",
+    "color-grading",
     "skills"
   ],
   "skills": "./skills/"

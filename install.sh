@@ -3,7 +3,9 @@ set -euo pipefail
 
 TARGET="${1:-all}"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-SRC="${SCRIPT_DIR}/skills/editing-ceremony-teasers"
+SKILL_NAME="reference-video-editor"
+LEGACY_NAME="editing-ceremony-teasers"
+SRC="${SCRIPT_DIR}/skills/${SKILL_NAME}"
 
 if [[ ! -f "${SRC}/SKILL.md" ]]; then
   echo "Error: SKILL.md not found at ${SRC}" >&2
@@ -12,8 +14,14 @@ fi
 
 install_to() {
   local label="$1"
-  local dest="$2"
-  mkdir -p "$(dirname "${dest}")"
+  local root="$2"
+  local dest="${root}/${SKILL_NAME}"
+  local legacy="${root}/${LEGACY_NAME}"
+  mkdir -p "${root}"
+  if [[ -d "${legacy}" ]]; then
+    rm -rf "${legacy}"
+    echo "Removed legacy [${label}] -> ${legacy}"
+  fi
   rm -rf "${dest}"
   cp -R "${SRC}" "${dest}"
   echo "Installed [${label}] -> ${dest}"
@@ -21,20 +29,20 @@ install_to() {
 
 case "${TARGET}" in
   all)
-    install_to "antigravity/.agents" "${HOME}/.agents/skills/editing-ceremony-teasers"
-    install_to "claude"              "${HOME}/.claude/skills/editing-ceremony-teasers"
-    install_to "codex"               "${HOME}/.codex/skills/editing-ceremony-teasers"
-    install_to "gemini"              "${HOME}/.gemini/skills/editing-ceremony-teasers"
-    install_to "cursor"              "${HOME}/.cursor/skills/editing-ceremony-teasers"
-    install_to "windsurf"            "${HOME}/.codeium/windsurf/skills/editing-ceremony-teasers"
+    install_to "antigravity/.agents" "${HOME}/.agents/skills"
+    install_to "claude"              "${HOME}/.claude/skills"
+    install_to "codex"               "${HOME}/.codex/skills"
+    install_to "gemini"              "${HOME}/.gemini/skills"
+    install_to "cursor"              "${HOME}/.cursor/skills"
+    install_to "windsurf"            "${HOME}/.codeium/windsurf/skills"
     ;;
-  antigravity) install_to "antigravity" "${HOME}/.agents/skills/editing-ceremony-teasers" ;;
-  claude)      install_to "claude"      "${HOME}/.claude/skills/editing-ceremony-teasers" ;;
-  codex)       install_to "codex"       "${HOME}/.codex/skills/editing-ceremony-teasers" ;;
-  gemini)      install_to "gemini"      "${HOME}/.gemini/skills/editing-ceremony-teasers" ;;
-  cursor)      install_to "cursor"      "${HOME}/.cursor/skills/editing-ceremony-teasers" ;;
-  windsurf)    install_to "windsurf"    "${HOME}/.codeium/windsurf/skills/editing-ceremony-teasers" ;;
-  project)     install_to "project"     "$(pwd)/.agents/skills/editing-ceremony-teasers" ;;
+  antigravity) install_to "antigravity" "${HOME}/.agents/skills" ;;
+  claude)      install_to "claude"      "${HOME}/.claude/skills" ;;
+  codex)       install_to "codex"       "${HOME}/.codex/skills" ;;
+  gemini)      install_to "gemini"      "${HOME}/.gemini/skills" ;;
+  cursor)      install_to "cursor"      "${HOME}/.cursor/skills" ;;
+  windsurf)    install_to "windsurf"    "${HOME}/.codeium/windsurf/skills" ;;
+  project)     install_to "project"     "$(pwd)/.agents/skills" ;;
   *)
     echo "Usage: $0 [all|antigravity|claude|codex|gemini|cursor|windsurf|project]" >&2
     exit 1

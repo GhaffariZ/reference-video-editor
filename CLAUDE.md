@@ -1,3 +1,3 @@
-# Editing Ceremony Teasers
+# Reference Video Editor
 
-Use [skills/editing-ceremony-teasers/SKILL.md](skills/editing-ceremony-teasers/SKILL.md) as the authoritative workflow for multi-camera ceremony, Hey'at, and #ماجرا teaser edits with After Effects, Premiere Pro XML, Suno beds, and board mixer WAVs.
+Use [skills/reference-video-editor/SKILL.md](skills/reference-video-editor/SKILL.md) as the authoritative 4-gate workflow for reference-driven edits, vertical/horizontal reels, interviews, and ceremony teasers with After Effects, Premiere Pro XML, and FFmpeg mastering.

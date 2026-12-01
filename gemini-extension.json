@@ -1,6 +1,6 @@
 {
-  "name": "editing-ceremony-teasers",
-  "description": "Multi-camera ceremony, Hey'at, and #ماجرا cinematic teaser skill for After Effects, Premiere XML, Suno tracks, and board audio",
-  "version": "1.0.0",
+  "name": "reference-video-editor",
+  "description": "Reference-driven universal video editing skill for After Effects, Premiere XML, and FFmpeg audio mastering across any aspect ratio and genre",
+  "version": "2.0.0",
   "contextFileName": "GEMINI.md"
 }

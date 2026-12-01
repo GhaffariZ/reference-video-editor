@@ -1,23 +1,24 @@
 {
-  "name": "editing-ceremony-teasers",
-  "description": "Use when planning, editing, color-matching, scoring, or rendering multi-camera ceremony, Hey'at, or #ماجرا cinematic event teasers with After Effects, Premiere XML, Suno tracks, board mixer WAVs (ZOOM), or local/AI SFX packs.",
-  "version": "1.0.0",
+  "name": "reference-video-editor",
+  "description": "Use when analyzing a reference video or planning, editing, color-grading, scoring, updating an After Effects project in place, or rendering any vertical, horizontal, interview, teaser, or event video with After Effects, Premiere XML, or FFmpeg audio mastering.",
+  "version": "2.0.0",
   "author": {
     "name": "Ghaffari",
     "email": "ma84ghaffari@gmail.com",
     "url": "https://github.com/GhaffariZ"
   },
-  "homepage": "https://github.com/GhaffariZ/editing-ceremony-teasers",
-  "repository": "https://github.com/GhaffariZ/editing-ceremony-teasers",
+  "homepage": "https://github.com/GhaffariZ/reference-video-editor",
+  "repository": "https://github.com/GhaffariZ/reference-video-editor",
   "license": "MIT",
   "keywords": [
     "skills",
     "video-editing",
+    "reference-video",
     "after-effects",
     "premiere-pro",
+    "reels",
     "ceremony-teaser",
-    "suno",
     "whisper",
-    "majara"
+    "color-grading"
   ]
 }

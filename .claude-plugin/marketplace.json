@@ -1,15 +1,15 @@
 {
   "name": "ghaffariz-skills",
-  "description": "Agent skills library by GhaffariZ including cinematic multi-camera ceremony & #ماجرا teaser workflows",
+  "description": "Cross-agent video production & creative skills library by GhaffariZ",
   "owner": {
     "name": "Ghaffari",
     "email": "ma84ghaffari@gmail.com"
   },
   "plugins": [
     {
-      "name": "editing-ceremony-teasers",
-      "description": "Multi-camera ceremony, Hey'at, and #ماجرا cinematic teaser editing skill for After Effects, Premiere XML, Suno beds, and board audio",
-      "version": "1.0.0",
+      "name": "reference-video-editor",
+      "description": "Reference-driven universal video editing workflow (Reels, interviews, theater, documentary, and #ماجرا ceremony teasers) for After Effects, Premiere XML, and FFmpeg audio mastering",
+      "version": "2.0.0",
       "source": "./",
       "author": {
         "name": "Ghaffari",

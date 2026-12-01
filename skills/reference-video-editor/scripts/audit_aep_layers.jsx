@@ -13,7 +13,7 @@ try {
     var bakFile = new File(AEP_BAK);
     srcFile.copy(bakFile);
     app.open(bakFile);
-    log.writeln("OPENED_BACKUP bytes=" + bakFile.length + " numItems=" + app.project.numItems);
+    log.writeln("OPENED_BACKUP bytes=" + bakFile.length + " numItems=" + app.project.numItems + " rqItems=" + app.project.renderQueue.numItems);
     for (var it = 1; it <= app.project.numItems; it++) {
         var item = app.project.item(it);
         if (item instanceof CompItem) {
@@ -43,12 +43,25 @@ try {
                             trStr = " TR[" + ks.join(",") + "]";
                         }
                     } catch (re) {}
+                    var maskCount = 0;
+                    try {
+                        var mp = lyr.property("ADBE Mask Parade");
+                        if (mp) maskCount = mp.numProperties;
+                    } catch (me) {}
+                    var audStr = "";
+                    try {
+                        var ag = lyr.property("ADBE Audio Group");
+                        if (ag && lyr.hasAudio) {
+                            var lvl = ag.property("ADBE Audio Levels");
+                            if (lvl) audStr = " audEn=" + lyr.audioEnabled + (lvl.numKeys ? (" audK=" + lvl.numKeys) : (" aud=[" + Number(lvl.value[0]).toFixed(1) + "]"));
+                        }
+                    } catch (ae) {}
                     var effStr = [];
                     var ep = lyr.property("ADBE Effect Parade");
                     if (ep) {
                         for (var ei = 1; ei <= ep.numProperties; ei++) {
                             var ef = ep.property(ei);
-                            if (ef.matchName === "ADBE Lumetri") {
+                            if (ef.matchName === "ADBE Lumetri" || ef.matchName === "ADBE Color Balance 2") {
                                 var vals = [];
                                 for (var pi = 1; pi <= ef.numProperties; pi++) {
                                     try {
@@ -58,13 +71,13 @@ try {
                                         }
                                     } catch (pe) {}
                                 }
-                                effStr.push("Lumetri(" + vals.join(", ") + ")");
+                                effStr.push(ef.name + "(" + vals.join(", ") + ")");
                             } else {
                                 effStr.push(ef.name + "[" + ef.matchName + (ef.enabled ? "" : ":DISABLED") + "]");
                             }
                         }
                     }
-                    log.writeln(li + ". en=" + lyr.enabled + " " + lyr.name + " | src=" + srcName + " | in=" + lyr.inPoint.toFixed(2) + " out=" + lyr.outPoint.toFixed(2) + " st=" + lyr.startTime.toFixed(2) + " sc=" + scStr + " pos=" + posStr + " op=" + opStr + trStr + " | fx=" + effStr.join("; "));
+                    log.writeln(li + ". en=" + lyr.enabled + " " + lyr.name + " | src=" + srcName + " | in=" + lyr.inPoint.toFixed(2) + " out=" + lyr.outPoint.toFixed(2) + " st=" + lyr.startTime.toFixed(2) + " sc=" + scStr + " pos=" + posStr + " op=" + opStr + " masks=" + maskCount + trStr + audStr + " | fx=" + effStr.join("; "));
                 } catch (le) {
                     log.writeln(li + ". LAYER_ERR=" + le.toString());
                 }
